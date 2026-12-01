@@ -14,23 +14,23 @@ x install docuum
 
 ## 代码洞察
 
-合计: **2,169** 行代码（覆盖前 5 种语言、共 **11** 个文件）。
+合计: **2,187** 行代码（覆盖前 5 种语言、共 **11** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 1,735 | 231 | 281 | 4 |
+| Rust | 1,754 | 237 | 283 | 4 |
 | Yaml | 236 | 57 | 30 | 3 |
 | Sh | 156 | 69 | 41 | 2 |
-| Toml | 33 | 0 | 4 | 1 |
+| Toml | 32 | 0 | 4 | 1 |
 | Dockerfile | 9 | 7 | 5 | 1 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.1 / 10**
+总评分: **4.3 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/22 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/24 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -41,8 +41,8 @@ x install docuum
 
 ## 发布
 
-- **最新版本**: `v0.27.3` (2026-10-25)
-- **最近提交**: 2026-11-21
+- **最新版本**: `v0.27.4` (2026-12-01)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 8 个
 
 ## 流行度
@@ -51,31 +51,31 @@ x install docuum
 
 ## 累计统计
 
-- **发布数**: 53 · **已合并 PR**: 374 · **开放 PR**: 1 · **已关闭 issue**: 44 · **开放 issue**: 12 · **提交数**: 797
+- **发布数**: 54 · **已合并 PR**: 376 · **开放 PR**: 2 · **已关闭 issue**: 44 · **开放 issue**: 12 · **提交数**: 799
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 11 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-01 | 2 | 22 | 0 | 1 | 0 | 22 |
-| 90d | 2026-09-01 | 3 | 32 | 1 | 1 | 0 | 35 |
-| last180d | 2026-06-03 | 3 | 68 | 1 | 1 | 0 | 72 |
-| 360d | 2025-12-05 | 5 | 86 | 1 | 3 | 0 | 98 |
-| last720d | 2024-12-10 | 7 | 107 | 1 | 5 | 2 | 167 |
+| 30d | 2026-11-01 | 1 | 12 | 1 | 0 | 0 | 12 |
+| last60d | 2026-10-02 | 3 | 24 | 1 | 1 | 0 | 24 |
+| 90d | 2026-09-02 | 4 | 33 | 2 | 1 | 0 | 37 |
+| last180d | 2026-06-04 | 4 | 70 | 2 | 1 | 0 | 74 |
+| 360d | 2025-12-06 | 6 | 88 | 2 | 3 | 0 | 100 |
+| last720d | 2024-12-11 | 8 | 109 | 2 | 5 | 2 | 169 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [docuum-aarch64-apple-darwin](https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-aarch64-apple-darwin) | 2.9 MiB | `native/darwin/arm64` |
-| [docuum-aarch64-pc-windows-msvc.exe](https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-aarch64-pc-windows-msvc.exe) | 2.2 MiB | `native/win/arm64` |
-| [docuum-aarch64-unknown-linux-gnu](https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-aarch64-unknown-linux-gnu) | 3.4 MiB | `native/linux/arm64/glibc` |
-| [docuum-aarch64-unknown-linux-musl](https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-aarch64-unknown-linux-musl) | 3.4 MiB | `native/linux/arm64/musl` |
-| [docuum-x86_64-apple-darwin](https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-x86_64-apple-darwin) | 3.0 MiB | `native/darwin/x64` |
-| [docuum-x86_64-pc-windows-msvc.exe](https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-x86_64-pc-windows-msvc.exe) | 2.6 MiB | `native/win/x64` |
-| [docuum-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-x86_64-unknown-linux-gnu) | 3.4 MiB | `native/linux/x64/glibc` |
-| [docuum-x86_64-unknown-linux-musl](https://github.com/stepchowfun/docuum/releases/download/v0.27.3/docuum-x86_64-unknown-linux-musl) | 3.6 MiB | `native/linux/x64/musl` |
+| [docuum-aarch64-apple-darwin](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-apple-darwin) | 3.4 MiB | `native/darwin/arm64` |
+| [docuum-aarch64-pc-windows-msvc.exe](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-pc-windows-msvc.exe) | 2.8 MiB | `native/win/arm64` |
+| [docuum-aarch64-unknown-linux-gnu](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-unknown-linux-gnu) | 3.9 MiB | `native/linux/arm64/glibc` |
+| [docuum-aarch64-unknown-linux-musl](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-unknown-linux-musl) | 3.9 MiB | `native/linux/arm64/musl` |
+| [docuum-x86_64-apple-darwin](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-apple-darwin) | 3.4 MiB | `native/darwin/x64` |
+| [docuum-x86_64-pc-windows-msvc.exe](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-pc-windows-msvc.exe) | 3.2 MiB | `native/win/x64` |
+| [docuum-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-unknown-linux-gnu) | 3.9 MiB | `native/linux/x64/glibc` |
+| [docuum-x86_64-unknown-linux-musl](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-unknown-linux-musl) | 4.0 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -86,4 +86,4 @@ docuum 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:39:31Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:06:56Z._

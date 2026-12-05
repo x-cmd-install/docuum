@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.27.4` (2026-12-01)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-05
 - **Assets in release**: 8
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 376 · **Open PRs**: 2 · **Closed issues**: 44 · **Open issues**: 12 · **Commits**: 799
+- **Releases**: 54 · **Merged PRs**: 377 · **Open PRs**: 2 · **Closed issues**: 44 · **Open issues**: 12 · **Commits**: 800
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 12 | 1 | 0 | 0 | 12 |
-| last60d | 2026-10-05 | 3 | 22 | 1 | 1 | 0 | 24 |
-| 90d | 2026-09-05 | 3 | 33 | 2 | 1 | 0 | 37 |
-| last180d | 2026-06-07 | 4 | 70 | 2 | 1 | 0 | 74 |
-| 360d | 2025-12-09 | 6 | 88 | 2 | 3 | 0 | 100 |
-| last720d | 2024-12-14 | 8 | 109 | 2 | 5 | 2 | 169 |
+| 30d | 2026-11-05 | 1 | 13 | 1 | 0 | 0 | 13 |
+| last60d | 2026-10-06 | 3 | 23 | 1 | 1 | 0 | 25 |
+| 90d | 2026-09-06 | 3 | 34 | 2 | 1 | 0 | 38 |
+| last180d | 2026-06-08 | 4 | 71 | 2 | 1 | 0 | 75 |
+| 360d | 2025-12-10 | 6 | 89 | 2 | 3 | 0 | 101 |
+| last720d | 2024-12-15 | 8 | 110 | 2 | 5 | 2 | 170 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for docuum lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:37:01Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:38:12Z._

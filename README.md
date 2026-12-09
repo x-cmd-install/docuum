@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 13 | 1 | 0 | 0 | 12 |
-| last60d | 2026-10-09 | 3 | 23 | 1 | 1 | 0 | 24 |
-| 90d | 2026-09-09 | 3 | 35 | 2 | 1 | 0 | 39 |
-| last180d | 2026-06-11 | 4 | 71 | 2 | 1 | 0 | 75 |
-| 360d | 2025-12-13 | 6 | 89 | 2 | 3 | 0 | 101 |
-| last720d | 2024-12-18 | 8 | 111 | 2 | 5 | 2 | 171 |
+| 30d | 2026-11-09 | 1 | 13 | 1 | 0 | 0 | 12 |
+| last60d | 2026-10-10 | 3 | 23 | 1 | 1 | 0 | 24 |
+| 90d | 2026-09-10 | 3 | 35 | 2 | 1 | 0 | 39 |
+| last180d | 2026-06-12 | 4 | 71 | 2 | 1 | 0 | 75 |
+| 360d | 2025-12-14 | 6 | 89 | 2 | 3 | 0 | 101 |
+| last720d | 2024-12-19 | 8 | 111 | 2 | 5 | 2 | 171 |
 
 ## Release assets
 
@@ -77,6 +77,16 @@ Lowest-scoring checks:
 | [docuum-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-unknown-linux-gnu) | 3.9 MiB | `native/linux/x64/glibc` |
 | [docuum-x86_64-unknown-linux-musl](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-unknown-linux-musl) | 4.0 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **27** distros on [repology.org](https://repology.org/project/docuum). **1** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.27.4` | ✅ latest |
+| Nix unstable | `0.27.3` | ⚠️ outdated |
+| Alpine edge | `0.26.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for docuum lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `docuum` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +96,4 @@ Install metadata for docuum lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:38:05Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:39:27Z._

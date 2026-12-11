@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 720 · **Forks**: 44 · **Open issues**: 56 · **Contributors**: 21
+- **Stars**: 721 · **Forks**: 44 · **Open issues**: 56 · **Contributors**: 21
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 14 | 1 | 0 | 0 | 13 |
-| last60d | 2026-10-11 | 3 | 23 | 1 | 1 | 0 | 25 |
-| 90d | 2026-09-11 | 3 | 36 | 2 | 1 | 0 | 40 |
-| last180d | 2026-06-13 | 4 | 72 | 2 | 1 | 0 | 76 |
-| 360d | 2025-12-15 | 6 | 90 | 2 | 3 | 0 | 102 |
-| last720d | 2024-12-20 | 8 | 112 | 2 | 5 | 2 | 172 |
+| 30d | 2026-11-11 | 1 | 14 | 1 | 0 | 0 | 13 |
+| last60d | 2026-10-12 | 3 | 23 | 1 | 1 | 0 | 25 |
+| 90d | 2026-09-12 | 3 | 36 | 2 | 1 | 0 | 40 |
+| last180d | 2026-06-14 | 4 | 72 | 2 | 1 | 0 | 76 |
+| 360d | 2025-12-16 | 6 | 90 | 2 | 3 | 0 | 102 |
+| last720d | 2024-12-21 | 8 | 112 | 2 | 5 | 2 | 172 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for docuum lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:01:47Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:19:53Z._

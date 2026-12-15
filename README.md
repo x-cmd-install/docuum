@@ -14,14 +14,14 @@ x install docuum
 
 ## Code insight
 
-Total: **2,189** lines of code across **11** files in the top 5 languages.
+Total: **2,190** lines of code across **11** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 1,754 | 237 | 283 | 4 |
 | Yaml | 238 | 57 | 30 | 3 |
 | Sh | 156 | 69 | 41 | 2 |
-| Toml | 32 | 0 | 4 | 1 |
+| Toml | 33 | 0 | 4 | 1 |
 | Dockerfile | 9 | 7 | 5 | 1 |
 
 ## OpenSSF Scorecard
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.27.4` (2026-12-01)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 8
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 382 · **Open PRs**: 2 · **Closed issues**: 44 · **Open issues**: 12 · **Commits**: 805
+- **Releases**: 54 · **Merged PRs**: 383 · **Open PRs**: 2 · **Closed issues**: 44 · **Open issues**: 12 · **Commits**: 806
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 16 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-15 | 3 | 26 | 1 | 1 | 0 | 26 |
-| 90d | 2026-09-15 | 3 | 39 | 2 | 1 | 0 | 36 |
-| last180d | 2026-06-17 | 4 | 75 | 2 | 1 | 0 | 74 |
-| 360d | 2025-12-19 | 6 | 93 | 2 | 3 | 0 | 105 |
-| last720d | 2024-12-24 | 8 | 115 | 2 | 5 | 2 | 175 |
+| 30d | 2026-11-15 | 1 | 12 | 1 | 0 | 0 | 10 |
+| last60d | 2026-10-16 | 3 | 26 | 1 | 1 | 0 | 27 |
+| 90d | 2026-09-16 | 3 | 39 | 2 | 1 | 0 | 37 |
+| last180d | 2026-06-18 | 4 | 76 | 2 | 1 | 0 | 75 |
+| 360d | 2025-12-20 | 6 | 94 | 2 | 3 | 0 | 106 |
+| last720d | 2024-12-25 | 8 | 116 | 2 | 5 | 2 | 176 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for docuum lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:00:45Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:36:09Z._

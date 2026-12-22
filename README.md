@@ -14,13 +14,13 @@ x install docuum
 
 ## Code insight
 
-Total: **2,190** lines of code across **11** files in the top 5 languages.
+Total: **2,217** lines of code across **11** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 1,754 | 237 | 283 | 4 |
 | Yaml | 238 | 57 | 30 | 3 |
-| Sh | 156 | 69 | 41 | 2 |
+| Sh | 183 | 67 | 41 | 2 |
 | Toml | 33 | 0 | 4 | 1 |
 | Dockerfile | 9 | 7 | 5 | 1 |
 
@@ -41,9 +41,9 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.27.4` (2026-12-01)
-- **Last commit**: 2026-12-18
-- **Assets in release**: 8
+- **Latest**: `v0.27.5` (2026-12-21)
+- **Last commit**: 2026-12-21
+- **Assets in release**: 9
 
 ## Popularity
 
@@ -51,31 +51,32 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 384 · **Open PRs**: 2 · **Closed issues**: 44 · **Open issues**: 12 · **Commits**: 807
+- **Releases**: 55 · **Merged PRs**: 385 · **Open PRs**: 2 · **Closed issues**: 44 · **Open issues**: 12 · **Commits**: 808
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 10 | 1 | 0 | 0 | 10 |
-| last60d | 2026-10-22 | 3 | 26 | 1 | 0 | 0 | 21 |
-| 90d | 2026-09-22 | 3 | 34 | 2 | 1 | 0 | 35 |
-| last180d | 2026-06-24 | 4 | 72 | 2 | 1 | 0 | 75 |
-| 360d | 2025-12-26 | 6 | 95 | 2 | 3 | 0 | 107 |
-| last720d | 2024-12-31 | 8 | 117 | 2 | 5 | 2 | 177 |
+| 30d | 2026-11-22 | 2 | 11 | 1 | 0 | 0 | 11 |
+| last60d | 2026-10-23 | 4 | 27 | 1 | 0 | 0 | 22 |
+| 90d | 2026-09-23 | 4 | 34 | 1 | 1 | 0 | 36 |
+| last180d | 2026-06-25 | 5 | 73 | 2 | 1 | 0 | 76 |
+| 360d | 2025-12-27 | 7 | 96 | 2 | 3 | 0 | 108 |
+| last720d | 2025-01-01 | 9 | 118 | 2 | 5 | 2 | 178 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [docuum-aarch64-apple-darwin](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-apple-darwin) | 3.4 MiB | `native/darwin/arm64` |
-| [docuum-aarch64-pc-windows-msvc.exe](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-pc-windows-msvc.exe) | 2.8 MiB | `native/win/arm64` |
-| [docuum-aarch64-unknown-linux-gnu](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-unknown-linux-gnu) | 3.9 MiB | `native/linux/arm64/glibc` |
-| [docuum-aarch64-unknown-linux-musl](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-aarch64-unknown-linux-musl) | 3.9 MiB | `native/linux/arm64/musl` |
-| [docuum-x86_64-apple-darwin](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-apple-darwin) | 3.4 MiB | `native/darwin/x64` |
-| [docuum-x86_64-pc-windows-msvc.exe](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-pc-windows-msvc.exe) | 3.2 MiB | `native/win/x64` |
-| [docuum-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-unknown-linux-gnu) | 3.9 MiB | `native/linux/x64/glibc` |
-| [docuum-x86_64-unknown-linux-musl](https://github.com/stepchowfun/docuum/releases/download/v0.27.4/docuum-x86_64-unknown-linux-musl) | 4.0 MiB | `native/linux/x64/musl` |
+| [docuum-aarch64-apple-darwin](https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-apple-darwin) | 3.4 MiB | `native/darwin/arm64` |
+| [docuum-aarch64-pc-windows-msvc.exe](https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-pc-windows-msvc.exe) | 2.8 MiB | `native/win/arm64` |
+| [docuum-aarch64-unknown-linux-gnu](https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-unknown-linux-gnu) | 4.0 MiB | `native/linux/arm64/glibc` |
+| [docuum-aarch64-unknown-linux-musl](https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-unknown-linux-musl) | 3.9 MiB | `native/linux/arm64/musl` |
+| [docuum-x86_64-apple-darwin](https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-apple-darwin) | 3.4 MiB | `native/darwin/x64` |
+| [docuum-x86_64-pc-windows-msvc.exe](https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-pc-windows-msvc.exe) | 3.2 MiB | `native/win/x64` |
+| [docuum-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-unknown-linux-gnu) | 3.9 MiB | `native/linux/x64/glibc` |
+| [docuum-x86_64-unknown-linux-musl](https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-unknown-linux-musl) | 4.0 MiB | `native/linux/x64/musl` |
+| [docuum.1](https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum.1) | 1.9 KiB | `other` |
 
 ## Improve this data
 
@@ -86,4 +87,4 @@ Install metadata for docuum lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:36:09Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:10:19Z._

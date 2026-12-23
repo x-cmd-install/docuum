@@ -1,3 +1,36 @@
+- repo: nix_stable_24_11
+  srcname: docuum
+  visiblename: docuum
+  version: 0.25.0
+  origversion: null
+  status: outdated
+  summary: Least recently used (LRU) eviction of Docker images
+  maintainers:
+    - mkg20001+nix@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: docuum
+  visiblename: docuum
+  version: 0.25.0
+  origversion: null
+  status: outdated
+  summary: Least recently used (LRU) eviction of Docker images
+  maintainers:
+    - mkg20001+nix@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: docuum
+  visiblename: docuum
+  version: 0.25.1
+  origversion: null
+  status: outdated
+  summary: Least recently used (LRU) eviction of Docker images
+  maintainers:
+    - mkg20001+nix@gmail.com
+  licenses:
+    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: docuum
@@ -247,7 +280,7 @@
 - repo: homebrew
   srcname: docuum
   visiblename: docuum
-  version: 0.27.4
+  version: 0.27.5
   origversion: null
   status: newest
   summary: Perform least recently used (LRU) eviction of Docker images
@@ -255,39 +288,6 @@
   srcname: docuum
   visiblename: docuum
   version: 0.24.0
-  origversion: null
-  status: outdated
-  summary: Least recently used (LRU) eviction of Docker images
-  maintainers:
-    - mkg20001+nix@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: docuum
-  visiblename: docuum
-  version: 0.25.0
-  origversion: null
-  status: outdated
-  summary: Least recently used (LRU) eviction of Docker images
-  maintainers:
-    - mkg20001+nix@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: docuum
-  visiblename: docuum
-  version: 0.25.0
-  origversion: null
-  status: outdated
-  summary: Least recently used (LRU) eviction of Docker images
-  maintainers:
-    - mkg20001+nix@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: docuum
-  visiblename: docuum
-  version: 0.25.1
   origversion: null
   status: outdated
   summary: Least recently used (LRU) eviction of Docker images
@@ -320,7 +320,7 @@
 - repo: nix_unstable
   srcname: docuum
   visiblename: docuum
-  version: 0.27.3
+  version: 0.27.4
   origversion: null
   status: outdated
   summary: Least recently used (LRU) eviction of Docker images

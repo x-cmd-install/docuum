@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 11 | 1 | 0 | 0 | 11 |
-| last60d | 2026-10-23 | 4 | 27 | 1 | 0 | 0 | 22 |
-| 90d | 2026-09-23 | 4 | 34 | 1 | 1 | 0 | 36 |
-| last180d | 2026-06-25 | 5 | 73 | 2 | 1 | 0 | 76 |
-| 360d | 2025-12-27 | 7 | 96 | 2 | 3 | 0 | 108 |
-| last720d | 2025-01-01 | 9 | 118 | 2 | 5 | 2 | 178 |
+| 30d | 2026-11-23 | 2 | 11 | 1 | 0 | 0 | 11 |
+| last60d | 2026-10-24 | 4 | 27 | 1 | 0 | 0 | 22 |
+| 90d | 2026-09-24 | 4 | 34 | 1 | 1 | 0 | 36 |
+| last180d | 2026-06-26 | 5 | 73 | 2 | 1 | 0 | 76 |
+| 360d | 2025-12-28 | 7 | 96 | 2 | 3 | 0 | 108 |
+| last720d | 2025-01-02 | 9 | 118 | 2 | 5 | 2 | 178 |
 
 ## Release assets
 
@@ -78,6 +78,16 @@ Lowest-scoring checks:
 | [docuum-x86_64-unknown-linux-musl](https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-unknown-linux-musl) | 4.0 MiB | `native/linux/x64/musl` |
 | [docuum.1](https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum.1) | 1.9 KiB | `other` |
 
+## Distribution status
+
+Reported by **27** distros on [repology.org](https://repology.org/project/docuum). **1** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.27.5` | ✅ latest |
+| Nix unstable | `0.27.4` | ⚠️ outdated |
+| Alpine edge | `0.26.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for docuum lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `docuum` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +97,4 @@ Install metadata for docuum lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:10:19Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:53:04Z._

@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3516032,
       "digest": "sha256:b4e6e94625846028ab9faa12e701cddf20cca0210d14de332408580db1671a75",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-21T07:04:21Z",
       "updated_at": "2026-12-21T07:04:21Z",
       "browser_download_url": "https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-apple-darwin"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2921472,
       "digest": "sha256:61a456a44a683450e54fe7279c2230976ccc13a5c9ce893246caab8a20fef217",
-      "download_count": 11,
+      "download_count": 14,
       "created_at": "2026-12-21T07:04:21Z",
       "updated_at": "2026-12-21T07:04:22Z",
       "browser_download_url": "https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-pc-windows-msvc.exe"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4148160,
       "digest": "sha256:6f52807cb9421d92508e1ecbdd0cdd0f84eb5e343f22f8598e4be20be8ed8d2c",
-      "download_count": 533,
+      "download_count": 758,
       "created_at": "2026-12-21T07:04:20Z",
       "updated_at": "2026-12-21T07:04:21Z",
       "browser_download_url": "https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-unknown-linux-gnu"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4117096,
       "digest": "sha256:dae0f4a630654f0f4d6550dce05a0769984dfa8560d11ad5e22c004607573a4f",
-      "download_count": 12,
+      "download_count": 47,
       "created_at": "2026-12-21T07:04:20Z",
       "updated_at": "2026-12-21T07:04:20Z",
       "browser_download_url": "https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-aarch64-unknown-linux-musl"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3600960,
       "digest": "sha256:f116a390a19d57ca3765cbc1d5f32ce0e0afe39ab47b6bfca3132d67815362d1",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-21T07:04:20Z",
       "updated_at": "2026-12-21T07:04:20Z",
       "browser_download_url": "https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-apple-darwin"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3317248,
       "digest": "sha256:de723c6435b85d4dafef071cac84bfc0065e7f8aa9bc9cf0e9593f6c4b225988",
-      "download_count": 17,
+      "download_count": 20,
       "created_at": "2026-12-21T07:04:21Z",
       "updated_at": "2026-12-21T07:04:22Z",
       "browser_download_url": "https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-pc-windows-msvc.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4118592,
       "digest": "sha256:1cf78a2f0cfc367e37878db8a123054cea6d19899d640bca841c4fdd877bbed2",
-      "download_count": 1727,
+      "download_count": 2480,
       "created_at": "2026-12-21T07:04:20Z",
       "updated_at": "2026-12-21T07:04:21Z",
       "browser_download_url": "https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-unknown-linux-gnu"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 4242032,
       "digest": "sha256:f898f6a8b75fb9f1a8b47dbbb78c304ad31cd12c81336dfdb87fa75c67bbc860",
-      "download_count": 58,
+      "download_count": 110,
       "created_at": "2026-12-21T07:04:20Z",
       "updated_at": "2026-12-21T07:04:20Z",
       "browser_download_url": "https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum-x86_64-unknown-linux-musl"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1942,
       "digest": "sha256:075a406e86b1f1806e82899fb764d7957e9cf857a0ae440242f75537d27f3971",
-      "download_count": 1966,
+      "download_count": 2821,
       "created_at": "2026-12-21T07:04:21Z",
       "updated_at": "2026-12-21T07:04:21Z",
       "browser_download_url": "https://github.com/stepchowfun/docuum/releases/download/v0.27.5/docuum.1"

@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 11 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-30 | 2 | 22 | 1 | 0 | 0 | 21 |
-| 90d | 2026-09-30 | 4 | 34 | 1 | 1 | 0 | 33 |
-| last180d | 2026-07-02 | 5 | 69 | 2 | 1 | 0 | 73 |
-| 360d | 2026-01-03 | 7 | 96 | 2 | 3 | 0 | 108 |
-| last720d | 2025-01-08 | 9 | 115 | 2 | 5 | 2 | 172 |
+| 30d | 2026-11-30 | 2 | 11 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-31 | 2 | 22 | 1 | 0 | 0 | 21 |
+| 90d | 2026-10-01 | 4 | 33 | 1 | 1 | 0 | 33 |
+| last180d | 2026-07-03 | 5 | 69 | 2 | 1 | 0 | 73 |
+| 360d | 2026-01-04 | 7 | 96 | 2 | 3 | 0 | 108 |
+| last720d | 2025-01-09 | 9 | 115 | 2 | 5 | 2 | 172 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for docuum lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:59:50Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:33:58Z._
